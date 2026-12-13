@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>BMI Calculator</h1>
+    <!-- Submit the form to the server using POST -->
+    <form action="/calculate-bmi" method="POST">
+      <label for="weight">Weight (kg):</label>
+      <input id="weight" name="weight" type="number" min="0.01" step="any" required>
+
+      <label for="height">Height (meters):</label>
+      <input id="height" name="height" type="number" min="0.01" step="any" placeholder="Example: 1.75" required>
+
+      <button type="submit">Calculate</button>
+    </form>
+  </main>
+</body>
+</html>

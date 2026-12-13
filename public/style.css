@@ -1,0 +1,46 @@
+/* General page styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  color: #1e293b;
+  padding: 20px;
+}
+
+/* Calculator container */
+main {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+}
+
+input, button {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px;
+  font-size: 16px;
+}
+
+button {
+  background: #4338ca;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background: #3730a3; }
+input:focus-visible, button:focus-visible, a:focus-visible {
+  outline: 3px solid #6366f1;
+  outline-offset: 3px;
+}
+
+/* CSS classes for result categories */
+.result { padding: 16px; border-radius: 8px; }
+.blue { background: #dbeafe; }
+.green { background: #dcfce7; }
+.yellow { background: #fef9c3; }
+.red { background: #fee2e2; }
+.note { font-size: 13px; line-height: 1.5; }
