@@ -176,9 +176,3 @@ These checks were run separately from the project's default `npm test` script. T
 The work started with a basic Express server and a GET route. The form and POST route were then added, followed by validation, BMI calculation, result categories, and CSS. HTML and CSS were separated from the server logic to make each file easier to read. The report includes user-captured screenshots of the application, the HTML source, and server routing in VS Code.
 
 The main concept demonstrated is the request-response cycle: the browser sends form data, Node.js processes it on the server, and Express sends back the result HTML. Understanding the difference between browser validation and server validation is also important for explaining this project.
-
-## Submission and defense
-
-Upload the source files, this README, and the `screenshots` folder to a **public GitHub repository**. Submit its URL on LMS before the stated deadline. The local `localhost:3000` URL is not the submission link.
-
-Before the defense, be able to explain GET versus POST, `req.body`, middleware, validation, the BMI formula, the category conditions, and how the template is filled. Be prepared to modify or debug the server code live.
